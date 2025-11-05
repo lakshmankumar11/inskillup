@@ -1,0 +1,68 @@
+.career-page {
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, rgba(20, 40, 90, 0.8), rgba(0, 120, 255, 0.35));
+  backdrop-filter: blur(12px);
+  padding: 80px 5%;
+  text-align: center;
+}
+
+.career-header h1 {
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.career-header p {
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 650px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.career-card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(18px);
+  padding: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.career-card h3 {
+  font-size: 1.25rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.career-card p {
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 16px;
+}
+
+.career-btn {
+  background: linear-gradient(135deg, #6a5af9, #3a8dff);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.career-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(100, 140, 255, 0.4);
+}

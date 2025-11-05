@@ -1,0 +1,469 @@
+/* 🌍 Global Reset */
+:root {
+  --primary-color: #b57edc; /* lavender */
+  --secondary-color:#f3e8ff; /* medium purple */
+  --background-color: #f3e8ff; /* light lavender */
+  --text-color: #e21e05; /* dark text for contrast */
+  --accent-color: #cba0ff; /* soft accent */
+  --font-family: "Poppins", sans-serif;
+  --lavender-light: #f3e8ff;
+  --lavender: #b57edc;
+  --lavender-dark: #9370db;
+  --text-dark: #2e2a47;
+  --white: #ffffff;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.home-container {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* 🌟 Hero Section */
+.hero {
+  position: relative;
+  height: 90vh;
+  width: 100%;
+  overflow: hidden;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-carousel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  filter: brightness(0.7);
+}
+
+.carousel-slide.active {
+  opacity: 5;
+}
+
+/* Hero content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 2rem;
+    animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content h1 {
+  font-size: 4.8rem;
+  margin-bottom: 15px;
+  line-height: 1.3;
+  color:#dedb0b;
+  font-size: 50px;
+  font-weight:bolder;
+  text-shadow: #000;
+}
+
+.hero-content p {
+  font-size: 3.2rem;
+  margin-bottom: 25px;
+  color:#090c01;
+}
+
+.cta-btn {
+  background: #ff6f61;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #ff3b2f;
+}
+
+/* Carousel Controls */
+.carousel-control {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  padding: 8px 14px;
+  z-index: 3;
+  transition: background 0.3s ease;
+}
+
+.carousel-control:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.carousel-control.prev {
+  left: 20px;
+}
+
+.carousel-control.next {
+  right: 20px;
+}
+
+/* Carousel Indicators */
+.carousel-indicators {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 3;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.indicator.active {
+  background: #ff6f61;
+  transform: scale(1.2);
+}
+
+/* 💡 Highlights Section */
+.highlights {
+  margin: 5% 7%;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.why-choose-title {
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  font-weight: 600;
+  color:var(--text-color);
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.highlight-card {
+  background:var(--accent-color);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  font-size: large;
+color:black;
+font-weight: bold;
+}
+
+
+.highlight-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.highlight-icon {
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 20px;
+}
+
+
+/* 💬 Testimonials */
+.testimonials {
+   margin: 5% 7%;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.testimonials-title {
+font-size: 2.2rem;
+  margin-bottom: 50px;
+  font-weight: 600;
+  color:var(--text-color);
+}
+
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.testimonial-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  color: #000 !important;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  gap: 10px;
+  justify-content: center;
+}
+.testimonaltext{
+  color: #000 !important;
+}
+
+.author-avatar {
+  width: 45px;
+  height: 45px;
+  background: #ff6f61;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+/* 🏅 Certifications */
+.certifications {
+  padding: 80px 5%;
+  text-align: center;
+  background: #ffffff;
+}
+
+.certifications-title {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.certificate-container {
+  display: flex;
+  justify-content: center;
+}
+
+.certificate-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 700px;
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-5px);
+}
+
+.certificate-img {
+  width: 100%;
+  height: auto;
+}
+
+.certificate-info {
+  padding: 20px;
+}
+
+.view-btn {
+  display: inline-block;
+  margin-top: 10px;
+  background: #ff6f61;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.view-btn:hover {
+  background: #ff3b2f;
+}
+
+/* ⚡ Inskill Pulse */
+
+.pulse-section {
+  padding: 60px 20px;
+  background: var(--lavender-light);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.pulse-section h2 {
+  font-size: 2rem;
+  color: var(--lavender-dark);
+  margin-bottom: 40px;
+  text-shadow: 0 0 6px rgba(147, 112, 219, 0.3);
+}
+
+.pulse-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.pulse-card {
+  position: relative;
+  width: 280px;
+  padding: 25px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--text-dark);
+  box-shadow: 0 6px 20px rgba(147, 112, 219, 0.3);
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pulse-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(147, 112, 219, 0.4);
+}
+
+.pulse-icon {
+  font-size: 2rem;
+  color: var(--lavender-dark);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pulse-card h4 {
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.pulse-date {
+  display: block;
+  color: var(--lavender-dark);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.pulse-card p {
+  font-size: 0.95rem;
+  color: #4a4a4a;
+}
+
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .cta-btn {
+    font-size: 1rem;
+    padding: 10px 25px;
+  }
+}
+/* certificates */
+.certificates-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f3f4f6, #ffffff);
+  text-align: center;
+}
+
+.cert-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.cert-subtitle {
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  font-size: 1rem;
+}
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.cert-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cert-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.cert-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.cert-name {
+  font-size: 1.2rem;
+  color: #111;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.cert-desc {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}

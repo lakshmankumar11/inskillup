@@ -1,0 +1,90 @@
+/* =============== FOOTER STYLES =============== */
+:root {
+  --pri-color: black;
+  
+}
+.footer {
+  background-color: var(--pri-color); /* deep navy gray */
+  color: #e5e7eb;
+  padding: 3rem 5rem 1rem;
+  font-family: "Poppins", sans-serif;
+}
+#footer{
+  color:var(--pri-color); /* deep navy gray */
+}
+
+/* ---------- CONTAINER ---------- */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+/* ---------- SECTION HEADINGS ---------- */
+.footer-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #3b82f6;
+  margin-bottom: 0.75rem;
+}
+
+.footer-heading {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+/* ---------- TEXT ---------- */
+.footer-text {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- LINKS ---------- */
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #cbd5e1;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #3b82f6;
+}
+
+/* ---------- COPYRIGHT ---------- */
+.footer-bottom {
+  border-top: 1px solid #1e293b;
+  text-align: center;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .footer {
+    padding: 2rem 2rem 1rem;
+  }
+
+  .footer-title {
+    font-size: 1.5rem;
+  }
+
+  .footer-container {
+    gap: 1.5rem;
+  }
+}

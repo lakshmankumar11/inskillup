@@ -1,0 +1,153 @@
+/* ===== Popup Overlay ===== */
+.enroll-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 420px;
+  background: rgb(204, 146, 227);
+  color: #e2e5ec;
+  padding: 35px 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  z-index: 2100;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  animation: popupFade 0.4s ease-in-out;
+}
+
+/* ===== Close Button ===== */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 20px;
+  font-size: 26px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: #e63946;
+}
+
+/* ===== Headings ===== */
+.enroll-popup h2 {
+  font-size: 1.6rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+.enroll-popup h3 {
+  font-size: 1.2rem;
+  color: #1f2937;
+  margin-bottom: 15px;
+}
+
+/* ===== Form ===== */
+.enroll-popup form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+  color: #000 !important;
+}
+
+.enroll-popup label {
+  font-size: 0.95rem;
+  color: #000;
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.enroll-popup input[type="text"],
+.enroll-popup input[type="email"],
+.enroll-popup input[type="tel"],
+.enroll-popup input[type="file"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.enroll-popup input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+/* ===== Radio Buttons ===== */
+.enroll-popup input[type="radio"] {
+  accent-color: #2563eb;
+  margin-right: 5px;
+  transform: scale(1.2);
+}
+
+.enroll-popup label:hover {
+  color: #2563eb;
+}
+
+/* ===== QR Section ===== */
+.enroll-popup img {
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 2px solid #e5e7eb;
+  transition: transform 0.3s ease;
+}
+
+.enroll-popup img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Buttons ===== */
+.enroll-popup button {
+  margin-top: 15px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.enroll-popup button:hover {
+  background: linear-gradient(135deg, #1e40af, #1d4ed8);
+  transform: scale(1.03);
+}
+
+/* ===== Animations ===== */
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -45%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 480px) {
+  .enroll-popup {
+    width: 90%;
+    padding: 25px 18px;
+  }
+
+  .enroll-popup h2 {
+    font-size: 1.4rem;
+  }
+
+  .enroll-popup button {
+    font-size: 0.95rem;
+  }
+}
+.formal{
+  color: #000 !important;
+}

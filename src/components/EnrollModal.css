@@ -1,0 +1,176 @@
+:root {
+  --lavender: #b57edc;
+  --lavender-light: #e9d5ff;
+  --lavender-dark: #7e5bef;
+  --text-dark: #2e2a47;
+  --white: #ffffff;
+  --shadow: rgba(147, 112, 219, 0.3);
+  --font: "Poppins", sans-serif;
+}
+
+/* ====== Overlay ====== */
+.enroll-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.4s ease forwards;
+}
+
+/* ====== Modal Container ====== */
+.modal-content {
+  background:var(--lavender-light);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  width: 90%;
+  max-width: 450px;
+  color: var(--text-dark);
+  font-family: var(--font);
+  text-align: center;
+  box-shadow: 0 8px 32px var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  transform: scale(0.9);
+  animation: popIn 0.4s ease forwards;
+}
+
+/* ====== Close Button ====== */
+.close-modal {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--lavender-dark);
+  cursor: pointer;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.close-modal:hover {
+  transform: rotate(90deg);
+  color: var(--lavender);
+}
+
+/* ====== Headings ====== */
+.modal-content h2 {
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+  color: var(--lavender-dark);
+}
+
+.modal-content p {
+  font-size: 1rem;
+  margin-bottom: 25px;
+  color: #444;
+}
+
+/* ====== Duration Section ====== */
+.duration-section {
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 8px rgba(147, 112, 219, 0.15);
+}
+
+.duration-section h3 {
+  color: var(--lavender-dark);
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+/* ====== Duration Options ====== */
+.duration-options {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 15px;
+}
+
+.duration-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  color: var(--text-dark);
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.duration-option input[type="radio"] {
+  accent-color: var(--lavender-dark);
+  transform: scale(1.1);
+}
+
+.duration-option:hover {
+  color: var(--lavender-dark);
+  transform: scale(1.05);
+}
+
+/* ====== Price Display ====== */
+.price-display {
+  font-size: 1.2rem;
+  color: var(--lavender-dark);
+  margin-top: 10px;
+}
+
+/* ====== Continue Button ====== */
+.enroll-continue-btn {
+  background: linear-gradient(135deg, var(--lavender-dark), var(--lavender));
+  color: var(--white);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 15px var(--shadow);
+}
+
+.enroll-continue-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px var(--shadow);
+}
+
+/* ====== Animations ====== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 480px) {
+  .modal-content {
+    padding: 25px 20px;
+  }
+
+  .duration-options {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .enroll-continue-btn {
+    width: 100%;
+  }
+}

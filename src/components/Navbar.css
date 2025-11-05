@@ -1,0 +1,185 @@
+/* =============== NAVBAR STYLES =============== */
+:root {
+  --primary-color: #b57edc; /* lavender */
+  --secondary-color: #9370db;
+  --background-color: #f3e8ff;
+  --text-color: #2e2a47;
+  --accent-color: #cba0ff;
+  --font-family: "Poppins", sans-serif;
+}
+
+/* ---------- TOP HEADER ---------- */
+.top-header {
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 14px;
+  padding: 8px 0;
+}
+.top-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+.top-header-left {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.top-header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.top-header-right a {
+  color: white;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+.top-header-right a:hover {
+  color: black;
+}
+
+/* ---------- MAIN NAVBAR ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 1rem 4rem;
+  font-family: var(--font-family);
+  transition: all 0.3s ease;
+}
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #222;
+  cursor: pointer;
+}
+.logo-img {
+  height: 45px;
+  width: 45px;
+  object-fit: contain;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.navbar-logo:hover .logo-img {
+  transform: scale(1.05);
+}
+
+/* ---------- NAV LINKS ---------- */
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+.navbar-link {
+  text-decoration: none;
+  color: #374151;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.25s ease, border-bottom 0.25s ease;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+.navbar-link:hover {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
+.navbar-link.active {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
+
+/* ---------- HAMBURGER MENU ---------- */
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.menu-toggle:hover {
+  color: var(--secondary-color);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 1rem 2rem;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+  }
+
+  .navbar-links.active {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navbar-link {
+    font-size: 1.1rem;
+    color: #222;
+  }
+
+  .top-header-container {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+  }
+}
+
+/* Extra Small Devices */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0.8rem 1.5rem;
+  }
+
+  .logo-img {
+    height: 35px;
+    width: 35px;
+  }
+
+  .navbar-logo {
+    font-size: 1.4rem;
+  }
+
+  .top-header {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  color: #222;
+  background-color: #f8f9fb;
+}
+
+
+/* Hero Section */
+.hero {
+  height: 70vh;
+  background: url("https://images.unsplash.com/photo-1519389950473-47ba0277781c") center/cover no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70vh;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.btn-primary {
+  background: #007bff;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #0056b3;
+}
+
+/* Jobs Section */
+.jobs-section {
+  padding: 60px 80px;
+  text-align: center;
+}
+
+.jobs-section h2 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #111;
+}
+
+.job-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.job-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+}
+
+.job-card h3 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.job-card ul {
+  margin: 10px 0 20px;
+  list-style: none;
+  color: #444;
+}
+
+.apply-btn {
+  background: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.apply-btn:hover {
+  background: #0056b3;
+}
+
+/* About Section */
+.about-section {
+  padding: 60px 80px;
+  background: #eef3f8;
+  text-align: center;
+}
+
+.about-section h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.about-section p {
+  margin-bottom: 15px;
+  color: #555;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
